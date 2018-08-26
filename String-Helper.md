@@ -1,4 +1,3 @@
-# String Helper
 
 *Helper* ini akan memudahkan dalam melakukan operasi terhadap variabel bertipe *String*.
 
